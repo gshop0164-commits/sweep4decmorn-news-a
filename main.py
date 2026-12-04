@@ -284,6 +284,7 @@ def draw_lead(c):
     tx = MARGIN + 28
     tw = W - 2 * MARGIN - 260
     c.text(tx, y + 24, "LEAD STORY  -  GEOPOLITICS", 2, RED_LT)
+    c.hline(tx, y + 46, 120, GOLD, 2)
     c.text(tx, y + 58, "UKRAINE WAR COULD", 5, WHITE)
     c.text(tx, y + 102, "SPREAD, RUBIO", 5, WHITE)
     c.text(tx, y + 146, "WARNS NATO", 5, WHITE)
